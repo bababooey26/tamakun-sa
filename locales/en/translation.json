@@ -1,0 +1,118 @@
+{
+  "nav": {
+    "home": "Home",
+    "what": "What We Do",
+    "portfolio": "Portfolio",
+    "global_vision": "Global Vision",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Shaping the Future <br /><span class=\"text-gradient\">of E-commerce</span>",
+    "description": "At Tamakun Group, we excel at building and developing products and brands, creating meaningful impact in e-commerce and modern retail while redefining market experience.",
+    "cta1": "Start a Conversation",
+    "cta2": "Explore Our Impact"
+  },
+  "stats": {
+    "brands": "Brands",
+    "products_sold": "product sold",
+    "customers": "Customers",
+    "products": "Products in lineup"
+  },
+  "methodology": {
+    "title": "Our Methodology",
+    "description": "We follow a four-step integrated approach at Tamakun to transform promising products and brands into market leaders, combining expertise, innovation, and precision.",
+    "step1": {
+      "title": "Discover",
+      "description": "We uncover products and brands with high growth potential, leveraging deep market analysis and consumer insight.",
+      "bullet1": "• Market and opportunity analysis",
+      "bullet2": "• Product & brand potential assessment",
+      "bullet3": "• Growth opportunity mapping"
+    },
+    "step2": {
+      "title": "Acquire",
+      "description": "We acquire and integrate promising assets seamlessly, ensuring rapid, tangible value creation.",
+      "bullet1": "• Deal negotiation & structuring",
+      "bullet2": "• Legal and operational setup",
+      "bullet3": "• Integration and go-to-market planning"
+    },
+    "step3": {
+      "title": "Scale",
+      "description": "We accelerate growth through market expansion, advanced technology, and operational excellence.",
+      "bullet1": "• Regional & international market entry",
+      "bullet2": "• Technology and digital infrastructure",
+      "bullet3": "• Team development and performance elevation"
+    },
+    "step4": {
+      "title": "Elevate",
+      "description": "We drive continuous innovation and optimization to sustain leadership and long-term success.",
+      "bullet1": "• Strategic advisory and innovation pipeline",
+      "bullet2": "• Performance tracking and insights",
+      "bullet3": "• Product and brand evolution"
+    }
+  },
+  "portfolio": {
+    "title": "Portfolio Success Stories",
+    "description": "Witness the transformation of regional brands into global market leaders",
+    "item1": {
+      "description": "The fastest-growing heat insulation and window tinting brand in Saudi Arabia. Born under the blazing Saudi sun, Best Shield has protected over 300,000 customers, delivering unmatched comfort, performance, and innovation.",
+      "growth": "+540% Revenue Growth"
+    },
+    "item2": {
+      "description": "The most trusted name in premium firewood and charcoal, transforming every gathering into a warm and unforgettable experience. Shaba is the top choice for quality and authenticity.",
+      "growth": "+120% Revenue Growth"
+    },
+    "item3": {
+      "description": "A favorite destination for men seeking refined elegance and durability. Alarabisa blends top-tier fabrics with exceptional craftsmanship, all at accessible prices — redefining the men’s fabric market.",
+      "growth": "+320% Revenue Growth"
+    },
+    "item4": {
+      "description": "A leading name in men’s tailoring, where timeless authenticity meets modern sophistication. Zahi delivers distinctive style and elegance for the discerning man.",
+      "growth": "+180% Revenue Growth"
+    }
+  },
+  "global_vision": {
+    "title": "From Riyadh to the World",
+    "description": "Tamakun Connecting peoples from Riyadh to all around the globe",
+    "item1": {
+      "title": "MENA Leadership",
+      "description": "Established presence across 6 Middle Eastern and North African markets with deep cultural understanding."
+    },
+    "item2": {
+      "title": "Retail Presence",
+      "description": "With over 200 retail locations and 15 flagship stores, we bring our brand closer to customers across the region."
+    },
+    "item3": {
+      "title": "Future Market Expansion",
+      "description": "We are actively exploring new market opportunities and strategic partnerships to expand Tamakun’s footprint into high-potential international regions."
+    }
+  },
+  "contact": {
+    "title": "We acquire and invest in promising online store",
+    "description": "Ready to grow and aim to have your store become part of our group?",
+    "form_title": "Start a Conversation",
+    "first_name": "First Name",
+    "last_name": "Last Name",
+    "email": "Email Address",
+    "company": "Company Name",
+    "message": "Tell us about your brand and goals...",
+    "submit": "Send Message",
+    "get_in_touch": "Get in Touch",
+    "address_title": "Headquarters",
+    "address": "Address: King Abdulaziz Road, Al Mursalat District, Riyadh, Saudi Arabia.",
+    "phone_title": "Phone",
+    "email_title": "Email",
+    "follow_us": "Follow Our Journey"
+  },
+  "footer": {
+    "description": "At Tamakun Group, we excel at building and developing products and brands, creating meaningful impact in e-commerce and modern retail while redefining market experience.",
+    "copyright": "© 2025 Tamakun. All Rights Reserved.",
+    "company": "Company",
+    "services": "Services",
+    "service1": "Brand Acquisition",
+    "service2": "Strategic Investment",
+    "service3": "Global Scaling",
+    "service4": "Market Entry"
+  },
+  "success_message": "Your message has been sent successfully!",
+  "error_message": "❌ Something went wrong. Please try again."
+}

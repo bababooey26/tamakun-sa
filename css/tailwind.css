@@ -1,0 +1,186 @@
+
+
+ 
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  
+  --color-primary: #3522DC; 
+  --color-primary-50: #F5F3FF; 
+  --color-primary-100: #EDE9FE; 
+  --color-primary-200: #DDD6FE; 
+  --color-primary-300: #C4B5FD; 
+  --color-primary-400: #A78BFA; 
+  --color-primary-500: #8B5CF6; 
+  --color-primary-600: #7C3AED; 
+  --color-primary-700: #3522DC; 
+  --color-primary-800: #5B21B6; 
+  --color-primary-900: #4C1D95; 
+
+  
+  --color-secondary: #5D4EE3; 
+  --color-secondary-50: #F5F3FF; 
+  --color-secondary-100: #EDE9FE; 
+  --color-secondary-200: #DDD6FE; 
+  --color-secondary-300: #C4B5FD; 
+  --color-secondary-400: #A78BFA; 
+  --color-secondary-500: #8B5CF6; 
+  --color-secondary-600: #5D4EE3; 
+  --color-secondary-700: #6D28D9; 
+  --color-secondary-800: #5B21B6; 
+  --color-secondary-900: #4C1D95; 
+
+  
+  --color-accent: #AB3BF4; 
+  --color-accent-50: #FAF5FF; 
+  --color-accent-100: #F3E8FF; 
+  --color-accent-200: #E9D5FF; 
+  --color-accent-300: #D8B4FE; 
+  --color-accent-400: #C084FC; 
+  --color-accent-500: #AB3BF4; 
+  --color-accent-600: #9333EA; 
+  --color-accent-700: #7E22CE; 
+  --color-accent-800: #6B21A8; 
+  --color-accent-900: #581C87; 
+
+  
+  --color-background: #FFFFFF; 
+  --color-surface: #F8F9FA; 
+  --color-surface-100: #F3F4F6; 
+  --color-surface-200: #E5E7EB; 
+  --color-surface-300: #D1D5DB; 
+
+  
+  --color-text-primary: #231F20; 
+  --color-text-secondary: #797778; 
+  --color-text-tertiary: #9CA3AF; 
+  --color-text-inverse: #FFFFFF; 
+
+  
+  --color-success: #10B981; 
+  --color-success-50: #ECFDF5; 
+  --color-success-100: #D1FAE5; 
+  --color-success-500: #10B981; 
+  --color-success-600: #059669; 
+
+  --color-warning: #F59E0B; 
+  --color-warning-50: #FFFBEB; 
+  --color-warning-100: #FEF3C7; 
+  --color-warning-500: #F59E0B; 
+  --color-warning-600: #D97706; 
+
+  --color-error: #EF4444; 
+  --color-error-50: #FEF2F2; 
+  --color-error-100: #FEE2E2; 
+  --color-error-500: #EF4444; 
+  --color-error-600: #DC2626; 
+
+  
+  --color-border: #E5E7EB; 
+  --color-border-light: #F3F4F6; 
+  --color-border-dark: #D1D5DB; 
+
+  
+  --shadow-primary: 0 4px 20px rgba(53, 34, 220, 0.08);
+  --shadow-light: 0 1px 3px rgba(0, 0, 0, 0.1);
+  --shadow-medium: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --shadow-large: 0 10px 25px rgba(0, 0, 0, 0.1);
+
+  
+  --timing-fast: 200ms;
+  --timing-normal: 300ms;
+  --timing-slow: 400ms;
+  --timing-hero: 600ms;
+}
+
+@layer base {
+  html {
+    font-family: 'Inter', sans-serif;
+  }
+  
+  body {
+    color: var(--color-text-primary);
+    background-color: var(--color-background);
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--color-text-primary);
+  }
+
+  .font-accent {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-white px-6 py-3 rounded-lg font-semibold transition-all duration-300 hover:bg-primary-600 focus:ring-2 focus:ring-primary-200 focus:outline-none;
+  }
+
+  .btn-secondary {
+    @apply bg-secondary text-white px-6 py-3 rounded-lg font-semibold transition-all duration-300 hover:bg-secondary-600 focus:ring-2 focus:ring-secondary-200 focus:outline-none;
+  }
+
+  .btn-accent {
+    @apply bg-accent text-white px-6 py-3 rounded-lg font-semibold transition-all duration-300 hover:bg-accent-600 focus:ring-2 focus:ring-accent-200 focus:outline-none;
+  }
+
+  .card {
+    @apply bg-white rounded-lg shadow-primary p-6 transition-all duration-300;
+  }
+
+  .card-hover {
+    @apply hover:shadow-large hover:-translate-y-1;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent;
+  }
+
+  .border-gradient {
+    @apply border border-transparent bg-gradient-to-r from-primary to-accent bg-clip-border;
+  }
+}
+
+@layer utilities {
+  .animation-fast {
+    transition-duration: var(--timing-fast);
+  }
+
+  .animation-normal {
+    transition-duration: var(--timing-normal);
+  }
+
+  .animation-slow {
+    transition-duration: var(--timing-slow);
+  }
+
+  .animation-hero {
+    transition-duration: var(--timing-hero);
+  }
+
+  .shadow-primary {
+    box-shadow: var(--shadow-primary);
+  }
+
+  .shadow-light {
+    box-shadow: var(--shadow-light);
+  }
+
+  .shadow-medium {
+    box-shadow: var(--shadow-medium);
+  }
+
+  .shadow-large {
+    box-shadow: var(--shadow-large);
+  }
+}
+
